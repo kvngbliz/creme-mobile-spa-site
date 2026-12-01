@@ -352,17 +352,33 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}body{background:var(--ivory
 @keyframes cremeRuleDraw{to{transform:scaleX(1)}}
 @media(prefers-reduced-motion:reduce){#cremePageLoader,#cremePageLoader .loader-logo,#cremePageLoader .loader-rule:after{animation:none!important;transition:none!important}}
 </style>
+
+<style>
+/* Transparent original Crémé logo: remove the old white badge behind it */
+.brand-mark {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+#cremePageLoader .loader-logo {
+  background: transparent !important;
+  mix-blend-mode: normal !important;
+}
+</style>
+
 </head>
 <body>
-<div id="cremePageLoader" role="status" aria-label="Loading Crémé Dé Lá Crémé"><img class="loader-logo" src="assets/creme-logo.jpg" alt="Crémé Dé Lá Crémé"><span class="loader-rule" aria-hidden="true"></span><span class="loader-caption">Relax · Recharge · Rejuvenate · Repeat</span></div>
+<div id="cremePageLoader" role="status" aria-label="Loading Crémé Dé Lá Crémé"><img class="loader-logo" src="assets/creme-logo-transparent.png" alt="Crémé Dé Lá Crémé"><span class="loader-rule" aria-hidden="true"></span><span class="loader-caption">Relax · Recharge · Rejuvenate · Repeat</span></div>
 <div class="topbar">Luxury wellness, delivered to your comfort</div>
 <header class="wrap nav">
-<a aria-label="Crémé Dé Lá Crémé home" class="brand" href="index.html#home"><img alt="Crémé Dé Lá Crémé logo" class="brand-mark" src="assets/creme-logo.jpg"/><span class="brand-name">Crémé Dé Lá Crémé<small>THE MOBILE SPA</small></span></a>
+<a aria-label="Crémé Dé Lá Crémé home" class="brand" href="index.html#home"><img alt="Crémé Dé Lá Crémé logo" class="brand-mark" src="assets/creme-logo-transparent.png"/><span class="brand-name">Crémé Dé Lá Crémé<small>THE MOBILE SPA</small></span></a>
 <nav class="navlinks" id="navlinks"><a href="index.html">Home</a><a aria-current="page" href="about.html">About</a><a href="treatments.html">Treatments</a><a href="pricing.html">Pricing</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="booking.html">Book a session</a></nav>
 <a class="btn" href="booking.html#booking">Book a session</a><button aria-label="Toggle menu" class="menu-btn" id="menuBtn">☰</button>
 </header><div aria-label="Our wellness experiences" class="luxury-marquee"><div class="luxury-marquee-track"><span>SWEDISH MASSAGE <b>✦</b></span><span>DEEP TISSUE <b>✦</b></span><span>SHIATSU <b>✦</b></span><span>THAI &amp; SPORTS <b>✦</b></span><span>HOT STONE <b>✦</b></span><span>PRIVATE WELLNESS <b>✦</b></span><span>SWEDISH MASSAGE <b>✦</b></span><span>DEEP TISSUE <b>✦</b></span><span>SHIATSU <b>✦</b></span><span>THAI &amp; SPORTS <b>✦</b></span><span>HOT STONE <b>✦</b></span><span>PRIVATE WELLNESS <b>✦</b></span></div></div>
 <main><section class="section about-section" id="about"><div class="wrap about-grid"><div class="visual-panel"><span>Make space for rest. You deserve it.</span></div><div class="about-copy"><div class="eyebrow">A more personal kind of wellness</div><h2>Wellness that comes to you.</h2><p>Crémé Dé Lá Crémé – The Mobile Spa brings a considered spa experience directly to you. Our mobile service is designed for clients who value comfort, convenience, privacy and time to recharge.</p><p>Whether you need to unwind after a demanding week or make relaxation part of your routine, let us help you make room for wellbeing.</p><div class="signature">Relax. Recharge. Rejuvenate. Repeat.</div></div></div></section><section class="experience-band" id="experience"><div class="wrap experience-band-inner"><span class="eyebrow">THE CRÉMÉ EXPERIENCE</span><p>Unhurried moments. Thoughtful details. <em>Wellbeing, made personal.</em></p><span class="experience-index">A PRIVATE SPA EXPERIENCE, BROUGHT TO YOU</span></div></section></main>
-<footer class="footer"><div class="wrap"><div class="footer-grid"><div><div class="brand"><img alt="Crémé Dé Lá Crémé logo" class="brand-mark" src="assets/creme-logo.jpg"/><span class="brand-name">Crémé Dé Lá Crémé<small>THE MOBILE SPA</small></span></div><p>Relax. Recharge. Rejuvenate. Repeat.</p></div><div class="footer-links"><a href="about.html#about">About</a><a href="treatments.html#services">Services</a><a href="pricing.html#pricing">Pricing</a><a href="gallery.html#gallery">Gallery</a><a href="index.html#reviews">Reviews</a><a href="booking.html#booking">Book a session</a></div></div><div class="copyright">© <span id="year"></span> Crémé Dé Lá Crémé – The Mobile Spa. All rights reserved.</div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><div class="brand"><img alt="Crémé Dé Lá Crémé logo" class="brand-mark" src="assets/creme-logo-transparent.png"/><span class="brand-name">Crémé Dé Lá Crémé<small>THE MOBILE SPA</small></span></div><p>Relax. Recharge. Rejuvenate. Repeat.</p></div><div class="footer-links"><a href="about.html#about">About</a><a href="treatments.html#services">Services</a><a href="pricing.html#pricing">Pricing</a><a href="gallery.html#gallery">Gallery</a><a href="index.html#reviews">Reviews</a><a href="booking.html#booking">Book a session</a></div></div><div class="copyright">© <span id="year"></span> Crémé Dé Lá Crémé – The Mobile Spa. All rights reserved.</div></div></footer>
 <a class="wa-float" href="https://wa.me/2348107670550?text=Hello%2C%20I%27d%20like%20to%20make%20a%20booking%20enquiry." rel="noopener" target="_blank">WhatsApp us ↗</a>
 <script>
 const dateInput=document.getElementById('appointmentDate');
